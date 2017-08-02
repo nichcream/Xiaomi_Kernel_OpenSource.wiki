@@ -1,0 +1,16 @@
+'''Welcome to the Xiaomi_Kernel_OpenSource wiki!'''
+
+ROM: '''MIUI'''<br>
+Current status:
+{| class="table" 
+|-
+!Boot: || OK
+|-
+!Network: || Working for non-European devices. LTE 4G fails on European.
+|-
+!WiFi: || WIP, pstore seems to interfere with the WLAN module.
+|-
+!Hardware: || OK
+|-
+!Reboot to recovery, bootloader, download, etc.: || WIP
+|}
