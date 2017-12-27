@@ -6,13 +6,9 @@ Current status:
 |-
 |Boot: || OK
 |-
-|Network: || Working for non-European devices. LTE 4G fails on European.
-|-
-|WiFi: || OK, additional module
+|WiFi: || OK
 |-
 |Hardware: || OK
-|-
-|Reboot to recovery, bootloader, download, etc.: || WIP, requires old bootloader ATM.
 |-
 !colspan="2"|Features
 |-
@@ -23,6 +19,4 @@ Current status:
 !zRAM || lz4 compression support
 |-
 !DT2W (double-tap-to-wake) || half + full screen, control with KA. Responsive. But still active in pocket mode.
-|-
-!Prima WLAN driver || separate module, stock version 3.0.10.234 
 |}
