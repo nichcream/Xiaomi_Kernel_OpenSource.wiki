@@ -1,6 +1,5 @@
 '''Welcome to the Xiaomi_Kernel_OpenSource wiki!'''
 
-ROM: '''MIUI'''<br>
 Current status:
 {| class="table" 
 |-
@@ -20,3 +19,12 @@ Current status:
 |-
 !DT2W (double-tap-to-wake) || half + full screen, control with KA. Responsive. But still active in pocket mode.
 |}
+
+TODO:<br>
+S2W<br>
+Disable adreno idler feature by default<br>
+lazyplug<br>
+remove all other hotplugs (causes issues)<br>
+Overclock + underclock cpu + gpu<br>
+Replace frandom with random from 4.2<br>
+Wireguard<br>
