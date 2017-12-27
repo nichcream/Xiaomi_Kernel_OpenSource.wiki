@@ -28,3 +28,8 @@ remove all other hotplugs (causes issues)<br>
 Overclock + underclock cpu + gpu<br>
 Replace frandom with random from 4.2<br>
 Wireguard<br>
+Slimbus OC<br>
+USB HID gadget support<br>
+Upstream Linux<br>
+Chill, electron governors<br>
+cssnappy comp<br>
